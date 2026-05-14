@@ -1,0 +1,40 @@
+<table class="table table-bordered" *ngIf="getstdArr.length > 0 ; else nostd">
+    <thead>
+        <tr>
+            <th>Sr No</th>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Email</th>
+            <th>Contact</th>
+            <th>Is Active</th>
+            <th>
+                Edit
+            </th>
+            <th>
+              Remove
+            </th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let std of getstdArr; let i = index ; trackBy : trackByFun">
+            <th>{{i + 1}}</th>
+            <th>{{std.fname}}</th>
+            <th>{{std.lname}}</th>
+            <th>{{std.email}}</th>
+            <th>{{std.contact}}</th>
+            <th>{{std.isActive}}</th>
+            <th><button
+                (click)="onEdit(std)"
+                mat-mini-fab color="primary"><mat-icon>edit</mat-icon></button></th>
+            <th><button
+              (click)="onRemove(std.stdId)"
+                mat-mini-fab color="warn"><mat-icon>delete</mat-icon></button></th>
+        </tr>
+    </tbody>
+</table>
+
+<ng-template #nostd>
+    <p class="alert alert-info">
+        No Students !!!
+    </p>
+</ng-template>

@@ -1,0 +1,19 @@
+
+
+<div class="card">
+    <div class="card-body">
+        <div class="form-group">
+            <label for="todoitem">Todo Item</label>
+            <input #todoitem type="text" class="form-control">
+        </div>
+        <button 
+        (click)="addTodo()"
+        *ngIf="!isInEditMode"
+        mat-raised-button color="primary" class="btn-block">Add Todo</button>
+        <button
+        (click)="onUpdate()"
+        *ngIf="isInEditMode"
+        mat-raised-button color="warn" class="btn-block">Update Todo</button>
+
+    </div>
+</div>

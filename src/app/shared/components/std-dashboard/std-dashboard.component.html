@@ -1,0 +1,23 @@
+
+
+<div class="row">
+    <div class="col-md-5">
+        <app-std-form
+        (emitupdateStd)="updatestd($event)"
+        [editstdObj]="editObj"
+        (emitNewStd)="getemitstd($event)"
+        ></app-std-form>
+    </div>
+    <div class="col-md-7">
+        <app-std-table
+        (emitEditObj)="getEditObj($event)"
+        (emitRemoveId)="getRemoveId($event)"
+        [getstdArr]="stdArr"
+        ></app-std-table>
+    </div>
+</div>
+
+
+
+
+

@@ -1,0 +1,36 @@
+<div class="card">
+    <div class="card-body">
+        <div class="form-group">
+            <label for="fname">First Name</label>
+            <input #fname type="text" class="form-control">
+        </div>
+        <div class="form-group">
+            <label for="lname">Last Name</label>
+            <input #lname type="text" class="form-control">
+        </div>
+        <div class="form-group">
+            <label for="email">Email</label>
+            <input #email type="text" class="form-control">
+        </div>
+        <div class="form-group">
+            <label for="contact">Contact</label>
+            <input #contact type="text" class="form-control">
+        </div>
+        <div class="form-group">
+            <label for="isActive">Is Active</label>
+            <select #isActive  class="form-control">
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+            </select>       
+         </div>
+        <button
+        (click)="onAdd()"
+        *ngIf="!isInEditMode"
+        mat-raised-button color="primary" class="btn-block">Add Students</button>
+        <button
+        (click)="onUpdate()"
+        *ngIf="isInEditMode"
+        mat-raised-button color="warn" class="btn-block">Update Students</button>
+
+    </div>
+</div>
