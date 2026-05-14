@@ -88,6 +88,7 @@ export class StdFormComponent implements OnInit, OnChanges {
       this.email.nativeElement.value = ''
       this.contact.nativeElement.value = ''
       this.isActive.nativeElement.value = true
+      this.isInEditMode = true
 
 
   }
